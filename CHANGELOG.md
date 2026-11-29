@@ -1,5 +1,22 @@
 # Versiones de Scrap Corsairs
 
+## 1.8 (2026-11-28)
+
+Versión 1.8: ¡nueva estética y la Costa Yucateca!
+- Estilo visual nuevo, inspirado en Breath of the Wild y Genshin: sombreado anime suave, contorno fino en personajes, robots y animales, y neblina azulada a lo lejos.
+- Mar nuevo: turquesa en la orilla, azul profundo mar adentro, espuma donde el agua toca la playa, el muelle o el barco, y olas con destellos del sol.
+- Islas con vegetación nueva: árboles, pinos, palmeras, arbustos con flores, helechos, flores y setas que se mecen con el viento, sobre un terreno pintado.
+- Ajustes > Gráficos: brillo y contraste, y niebla volumétrica (se puede apagar si tu equipo va lento).
+- Barco nuevo: timón a tu medida, velas más altas para ver el horizonte que se pliegan y enrollan en su verga, escalas de cuerda, anclas con cadena y cañones nuevos.
+- Costa Yucateca: Progreso y Chelem con su letrero, malecón, muelle de arcos, kiosco, gente con sus casas y rutinas, y comerciantes que venden por Oro.
+- Misiones de Don Chepe, robotito bomba, revólver de chatarra y su munición.
+- Animales en la isla (cerdos, gallinas, cangrejos y gaviotas) y patrullas de robots.
+- Interfaz nueva al estilo Zelda: menú de inventario (Tab) y menú del mundo (M) con mapa, diario de viaje, enciclopedia y personajes; diálogos y menú principal nuevos.
+- Cámara en tercera persona libre y primera persona con los brazos de tu personaje.
+- Tirar objetos (G), cofres para guardar y almacén del barco compartido.
+- Arreglos: el mapa ya no se congela al cargar, el terreno es sólido y lo suelto no te lanza por los aires.
+- Tus partidas guardadas siguen; por la vegetación nueva, algún árbol que hayas talado puede volver a aparecer.
+
 ## 1.7 (2026-11-23)
 
 Versión 1.7: ¡barco nuevo!
