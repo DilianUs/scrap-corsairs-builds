@@ -1,5 +1,14 @@
 # Versiones de Scrap Corsairs
 
+## 1.9 (2026-11-29)
+
+- Un solo menú: Alforja, Forja, Personajes, Diario de viaje, Mapa y Enciclopedia son pestañas de la misma ventana. Tab la abre en la Alforja y M en el Mapa; Esc abre aparte el Menú con Ajustes. La ventana es más ancha y las pestañas ya no se cortan.
+- Mazmorras de un cuarto con su cofre, para que las misiones se puedan completar.
+- Misiones: los pasos de «tener» siguen cumplidos aunque gastes lo que tenías (por ejemplo, al fabricar el hacha o el pico).
+- La casilla en mano de la barra rápida se ilumina entera y se ve más grande.
+- Las patrullas de robots ya no se quedan paradas.
+- Menos tirones: al amanecer los campamentos y animales vuelven poco a poco, y la explosión del robotito bomba ya no congela el juego.
+
 ## 1.8 (2026-11-28)
 
 Versión 1.8: ¡nueva estética y la Costa Yucateca!
