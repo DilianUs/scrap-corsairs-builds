@@ -1,5 +1,15 @@
 # Versiones de Scrap Corsairs
 
+## 1.10 (2026-12-01)
+
+- Varias partidas guardadas, cada una con su nombre (como en Stardew Valley). En el menú principal: Continuar (la más reciente), Cargar partida (con Borrar) y Nueva partida, que pide el nombre. Tu partida de antes sigue ahí como «Mi partida». En línea, el anfitrión elige en la sala partida nueva o una guardada.
+- Guardado más seguro: si una partida se estropea (por ejemplo, si se va la luz mientras guarda), se carga su copia.
+- Armas nuevas tras vencer a la Prensa: Don Pancho enseña el Revólver (el doble de daño que el de chatarra, 4,5 s entre disparos), Don Chucho el Mosquete (3,5 veces el de chatarra, 6,5 s, balas largas) y Don Beto la Espada pirata. Hay que volver al Taller del Armero por sus piezas.
+- El revólver de chatarra hace un 50 % más de daño.
+- Mientras un arma recarga puedes moverte, esquivar y cambiar de arma; su casilla de la barra rápida se oscurece hasta que está lista.
+- En primera persona ya se ven las armas de fuego en la mano.
+- El panel de descripción del menú ya no cambia de tamaño con el texto: lo largo se desplaza dentro.
+
 ## 1.9 (2026-11-29)
 
 - Un solo menú: Alforja, Forja, Personajes, Diario de viaje, Mapa y Enciclopedia son pestañas de la misma ventana. Tab la abre en la Alforja y M en el Mapa; Esc abre aparte el Menú con Ajustes. La ventana es más ancha y las pestañas ya no se cortan.
