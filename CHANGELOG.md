@@ -1,5 +1,15 @@
 # Versiones de Scrap Corsairs
 
+## 1.11 (2026-12-20)
+
+- En línea, todos veis a los mismos vecinos y animales: dónde están, qué hacen, qué dicen y quién caza a quién. Cada jugador se lleva su propia carne.
+- A Don Chepe, a los vendedores y a quien da misiones ya no se les puede golpear ni empujar: siempre están en su sitio.
+- Cada pueblo tiene siempre los mismos vecinos, y el vecino que acaba en el mar o bajo un muelle vuelve al pueblo.
+- La misión que rastreas se ve bajo el minimapa, con su lista de pasos: lo hecho, lo que toca (con la distancia) y lo que falta. Al terminarla te dice con quién volver y la brújula te lleva.
+- La brújula ya no se queda apuntando al sitio de una misión anterior.
+- El diario (J) da una pista de dónde encontrar lo que pide cada misión.
+- Corregido: las parejas de vecinos podían salir disparadas a través del suelo al levantarse.
+
 ## 1.10 (2026-12-01)
 
 - Varias partidas guardadas, cada una con su nombre (como en Stardew Valley). En el menú principal: Continuar (la más reciente), Cargar partida (con Borrar) y Nueva partida, que pide el nombre. Tu partida de antes sigue ahí como «Mi partida». En línea, el anfitrión elige en la sala partida nueva o una guardada.
